@@ -41,7 +41,7 @@
     "@types/node": "24.19.4",
     "prettier": "3.10.1",
     "typescript": "7.0.2",
-    "vitest": "5.1.0",
+    "vitest": "5.1.2",
     "web-streams-polyfill": "4.5.1"
   }
 }
