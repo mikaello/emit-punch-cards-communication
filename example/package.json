@@ -10,7 +10,7 @@
   "license": "GPL-3.0",
   "devDependencies": {
     "@types/w3c-web-usb": "1.0.14",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "vite": "8.4.6"
   },
   "dependencies": {
